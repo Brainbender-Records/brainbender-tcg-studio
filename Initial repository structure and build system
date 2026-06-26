@@ -1,0 +1,23 @@
+brainbender-tcg-studio/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── Makefile
+├── pyproject.toml
+├── requirements.txt
+├── BRAINBENDER_RULES.md
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── application.py
+│   └── constants.py
+│
+├── resources/
+├── artwork/
+├── frames/
+├── layouts/
+├── exports/
+├── projects/
+└── docs/
